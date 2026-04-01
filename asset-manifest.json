@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/moments-of-awakening/static/css/main.e6c13ad2.css",
+    "main.js": "/moments-of-awakening/static/js/main.5152ae97.js",
+    "static/js/453.1886fc86.chunk.js": "/moments-of-awakening/static/js/453.1886fc86.chunk.js",
+    "index.html": "/moments-of-awakening/index.html",
+    "main.e6c13ad2.css.map": "/moments-of-awakening/static/css/main.e6c13ad2.css.map",
+    "main.5152ae97.js.map": "/moments-of-awakening/static/js/main.5152ae97.js.map",
+    "453.1886fc86.chunk.js.map": "/moments-of-awakening/static/js/453.1886fc86.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.5152ae97.js"
+  ]
+}
